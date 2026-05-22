@@ -1,0 +1,6 @@
+plant_id,plant_name,region,plant_type,avg_efficiency_percent,avg_cost_per_mwh,total_downtime_hours,total_net_revenue_eur,risk_category
+PLANT_B,South Solar Farm,South,Solar,86.24,3.76,105.0,14798004.14,High Risk
+PLANT_D,East Hydro Station,East,Hydro,85.99,2.51,95.0,17024821.37,High Risk
+PLANT_A,North Wind Park,North,Wind,86.77,2.17,84.0,21587777.84,High Risk
+PLANT_E,West Hybrid Plant,West,Hybrid,86.75,2.1,85.0,20741272.43,High Risk
+PLANT_C,Central Gas Unit,Central,Gas,87.05,1.78,101.0,34581525.3,High Risk

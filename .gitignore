@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+.env
+.venv/
+.ipynb_checkpoints/
+
+.vscode/
+
+data/warehouse/
+*.duckdb
+*.duckdb.wal
+
+.DS_Store
+Thumbs.db

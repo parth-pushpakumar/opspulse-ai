@@ -1,0 +1,31 @@
+region,plant_type,plant_id,cost_type,total_cost_eur,avg_daily_cost_eur,number_of_records
+South,Solar,PLANT_B,External Service,265308.76,4737.66,56
+Central,Gas,PLANT_C,Fuel,242978.5,4417.79,55
+Central,Gas,PLANT_C,External Service,205827.62,4786.69,43
+North,Wind,PLANT_A,External Service,188549.13,4489.27,42
+East,Hydro,PLANT_D,External Service,183396.78,4168.11,44
+West,Hybrid,PLANT_E,External Service,178488.89,4353.39,41
+West,Hybrid,PLANT_E,Maintenance,142038.25,2290.94,62
+South,Solar,PLANT_B,Maintenance,137997.57,2555.51,54
+North,Wind,PLANT_A,Maintenance,129813.53,2277.43,57
+Central,Gas,PLANT_C,Maintenance,123631.04,2247.84,55
+East,Hydro,PLANT_D,Maintenance,114183.01,2195.83,52
+East,Hydro,PLANT_D,Inspection,104255.85,1603.94,65
+South,Solar,PLANT_B,Labor,93443.26,1668.63,56
+East,Hydro,PLANT_D,Spare Parts,92010.06,1437.66,64
+South,Solar,PLANT_B,Spare Parts,89131.33,1310.75,68
+North,Wind,PLANT_A,Labor,88706.24,1584.04,56
+South,Solar,PLANT_B,Inspection,85489.0,1401.46,61
+North,Wind,PLANT_A,Inspection,83762.68,1675.25,50
+North,Wind,PLANT_A,Spare Parts,81795.48,1410.27,58
+West,Hybrid,PLANT_E,Labor,79903.98,1566.74,51
+Central,Gas,PLANT_C,Inspection,78331.74,1506.38,52
+West,Hybrid,PLANT_E,Spare Parts,74777.67,1410.9,53
+Central,Gas,PLANT_C,Labor,72791.78,1373.43,53
+Central,Gas,PLANT_C,Spare Parts,72069.55,1441.39,50
+West,Hybrid,PLANT_E,Inspection,66760.5,1335.21,50
+East,Hydro,PLANT_D,Labor,60476.03,1343.91,45
+East,Hydro,PLANT_D,Fuel,16608.6,325.66,51
+West,Hybrid,PLANT_E,Fuel,15892.3,305.62,52
+North,Wind,PLANT_A,Fuel,15381.96,284.85,54
+South,Solar,PLANT_B,Fuel,15136.87,302.74,50

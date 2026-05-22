@@ -1,0 +1,5 @@
+model_name,MAE,RMSE,R2,MAPE_percent
+Random Forest,321.55,390.39,0.6334,21.52
+Linear Regression,337.32,395.04,0.6246,22.55
+Gradient Boosting,337.42,404.8,0.6058,22.88
+Dummy Baseline,496.56,645.83,-0.0033,33.29

@@ -1,0 +1,6 @@
+plant_id,plant_name,region,plant_type,capacity_mw,total_energy_generated_mwh,avg_efficiency_percent,avg_utilization_percent,total_downtime_hours,total_operating_cost_eur,avg_cost_per_mwh,total_net_revenue_eur
+PLANT_C,Central Gas Unit,Central,Gas,150,467613.5,87.05,72.16,101.0,795630.23,1.78,34581525.3
+PLANT_A,North Wind Park,North,Wind,120,295450.93,86.77,56.99,84.0,588009.02,2.17,21587777.84
+PLANT_E,West Hybrid Plant,West,Hybrid,110,283180.7,86.75,59.59,85.0,557861.59,2.1,20741272.43
+PLANT_D,East Hydro Station,East,Hydro,80,233942.77,85.99,67.69,95.0,570930.33,2.51,17024821.37
+PLANT_B,South Solar Farm,South,Solar,95,205694.09,86.24,50.12,105.0,686506.79,3.76,14798004.14

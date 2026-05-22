@@ -1,0 +1,6 @@
+plant_id,plant_name,region,plant_type,capacity_mw,commission_year
+PLANT_A,North Wind Park,North,Wind,120,2017
+PLANT_B,South Solar Farm,South,Solar,95,2019
+PLANT_C,Central Gas Unit,Central,Gas,150,2015
+PLANT_D,East Hydro Station,East,Hydro,80,2012
+PLANT_E,West Hybrid Plant,West,Hybrid,110,2021
